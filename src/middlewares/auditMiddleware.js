@@ -1,4 +1,4 @@
-const AuditLog = require("../models/auditLog");
+const AuditLog = require("../models/auditlog");
 
 const auditMiddleware = async (req, res, next) => {
 
